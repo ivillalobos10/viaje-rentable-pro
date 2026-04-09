@@ -1,246 +1,246 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Viaje Rentable Pro</title>
-
-<style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif;}
-
-body{
-    background:#06070a;
-    color:white;
-}
-
-/* NAV */
-nav{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:20px 40px;
-    border-bottom:1px solid rgba(255,255,255,0.1);
-}
-
-nav .logo{
-    display:flex;
-    align-items:center;
-    gap:10px;
-}
-
-nav img{
-    width:40px;
-    border-radius:10px;
-}
-
-nav a{
-    color:#aaa;
-    text-decoration:none;
-    margin-left:20px;
-}
-
-nav a:hover{
-    color:white;
-}
-
-/* HERO */
-.hero{
-    padding:80px 40px;
-    display:flex;
-    flex-wrap:wrap;
-    align-items:center;
-    justify-content:space-between;
-}
-
-.hero-text{
-    max-width:500px;
-}
-
-.hero h1{
-    font-size:48px;
-    margin:20px 0;
-}
-
-.hero p{
-    color:#aaa;
-    margin-bottom:20px;
-}
-
-.btn{
-    background:#22d3ee;
-    color:black;
-    padding:12px 25px;
-    border-radius:10px;
-    text-decoration:none;
-    font-weight:bold;
-    display:inline-block;
-    transition:0.3s;
-}
-
-.btn:hover{
-    transform:scale(1.05);
-}
-
-/* CARD APP */
-.app-card{
-    background:#0b1220;
-    padding:20px;
-    border-radius:25px;
-    width:300px;
-    box-shadow:0 0 40px rgba(34,211,238,0.2);
-}
-
-.app-card h3{
-    margin-bottom:10px;
-}
-
-.highlight{
-    background:linear-gradient(90deg,#22d3ee,#3b82f6);
-    color:black;
-    padding:10px;
-    border-radius:10px;
-    text-align:center;
-    font-weight:bold;
-}
-
-/* SECTIONS */
-.section{
-    padding:80px 40px;
-    text-align:center;
-}
-
-.section h2{
-    margin-bottom:20px;
-}
-
-.grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
-    gap:20px;
-    margin-top:30px;
-}
-
-.card{
-    background:#111;
-    padding:20px;
-    border-radius:15px;
-    border:1px solid rgba(255,255,255,0.1);
-}
-
-/* FOOTER */
-footer{
-    padding:30px;
-    text-align:center;
-    color:#777;
-    border-top:1px solid rgba(255,255,255,0.1);
-}
-</style>
-
-</head>
-
-<body>
-
-<!-- NAV -->
-<nav>
-    <div class="logo">
-        <img src="https://i.imgur.com/0y0y0y0.png" alt="">
-        <div>
-            <strong>VTG SYSTEMS</strong><br>
-            <small style="color:#888;">Tecnología para decisiones inteligentes</small>
+export default function ViajeRentableProLanding() {
+  return (
+    <div className="min-h-screen bg-black text-white">
+      <section className="relative overflow-hidden border-b border-white/10 bg-gradient-to-b from-zinc-900 via-black to-black">
+        <div className="absolute inset-0 opacity-20">
+          <div className="absolute -top-24 left-1/2 h-72 w-72 -translate-x-1/2 rounded-full bg-cyan-400/20 blur-3xl" />
         </div>
-    </div>
 
-    <div>
-        <a href="#funciones">Funciones</a>
-        <a href="#beneficios">Beneficios</a>
-        <a href="#faq">FAQ</a>
-    </div>
-</nav>
+        <div className="relative mx-auto max-w-6xl px-6 py-16 md:py-24">
+          <div className="grid items-center gap-10 md:grid-cols-2">
+            <div>
+              <div className="mb-4 inline-flex items-center rounded-full border border-cyan-400/20 bg-cyan-400/10 px-4 py-2 text-sm text-cyan-200">
+                Aprobada para Android • Prueba gratis disponible
+              </div>
 
-<!-- HERO -->
-<section class="hero">
+              <div className="mb-6 flex items-center gap-4">
+                <div className="h-14 w-14 overflow-hidden rounded-xl border border-white/10 bg-black shadow-md">
+                  <img
+                    src="/mnt/data/WhatsApp Image 2026-04-09 at 16.39.12.jpeg"
+                    alt="Viaje Rentable Pro"
+                    className="h-full w-full object-cover"
+                  />
+                </div>
+                <div>
+                  <p className="text-sm tracking-[0.3em] text-zinc-400">VTG SYSTEMS</p>
+                  <p className="text-sm text-zinc-500">Tecnología para decisiones más inteligentes</p>
+                </div>
+              </div>
 
-    <div class="hero-text">
-        <small style="color:#22d3ee;">Viaje Rentable Pro</small>
+              <h1 className="text-4xl font-bold leading-tight md:text-6xl">
+                Potencia tus ganancias y decide mejor cada viaje con <span className="text-cyan-300">Viaje Rentable Pro</span>
+              </h1>
 
-        <h1>Decide mejor cada viaje y aumenta tus ganancias</h1>
+              <p className="mt-6 max-w-xl text-base leading-7 text-zinc-300 md:text-lg">
+                Analiza ofertas en tiempo real, revisa la rentabilidad estimada y toma decisiones más inteligentes antes de aceptar una ruta.
+              </p>
 
-        <p>
-            Analiza viajes en tiempo real, calcula rentabilidad y recibe una recomendación clara antes de aceptar.
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+                <a
+                  href="#descarga"
+                  className="rounded-2xl bg-cyan-400 px-6 py-3 text-center font-semibold text-black transition hover:scale-[1.02]"
+                >
+                  Descargar gratis
+                </a>
+                <a
+                  href="#funciones"
+                  className="rounded-2xl border border-white/20 px-6 py-3 text-center font-semibold text-white transition hover:bg-white/5"
+                >
+                  Ver funciones
+                </a>
+              </div>
+
+              <div className="mt-8 flex flex-wrap items-center gap-3 text-sm text-zinc-400">
+                <span>Prueba gratis por 5 días</span>
+                <span>•</span>
+                <span>Compatible con Android</span>
+                <span>•</span>
+                <span>Hecha para conductores</span>
+              </div>
+
+              <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-3">
+                <div className="rounded-2xl border border-white/10 bg-white/5 p-4">
+                  <p className="text-2xl font-bold text-cyan-300">Tiempo real</p>
+                  <p className="text-sm text-zinc-400">análisis inmediato</p>
+                </div>
+                <div className="rounded-2xl border border-white/10 bg-white/5 p-4">
+                  <p className="text-2xl font-bold text-cyan-300">5 días</p>
+                  <p className="text-sm text-zinc-400">de prueba gratis</p>
+                </div>
+                <div className="rounded-2xl border border-white/10 bg-white/5 p-4">
+                  <p className="text-2xl font-bold text-cyan-300">Simple</p>
+                  <p className="text-sm text-zinc-400">rápida de usar</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="flex justify-center md:justify-end">
+              <div className="w-full max-w-sm rounded-[2rem] border border-cyan-400/20 bg-zinc-950 p-3 shadow-2xl shadow-cyan-400/10">
+                <div className="rounded-[1.6rem] border border-white/10 bg-zinc-900 p-4">
+                  <div className="mb-4 flex items-center justify-between">
+                    <div>
+                      <p className="text-sm text-zinc-400">Oferta detectada</p>
+                      <p className="text-lg font-semibold">La Florida → Providencia</p>
+                    </div>
+                    <div className="rounded-xl bg-cyan-400 px-3 py-1 text-sm font-bold text-black">CLP</div>
+                  </div>
+
+                  <div className="space-y-3">
+                    <div className="rounded-2xl bg-black p-4">
+                      <div className="flex items-center justify-between text-sm text-zinc-400">
+                        <span>Ganancia estimada</span>
+                        <span className="text-white">$7.800</span>
+                      </div>
+                    </div>
+
+                    <div className="grid grid-cols-2 gap-3">
+                      <div className="rounded-2xl bg-black p-4">
+                        <p className="text-sm text-zinc-400">Distancia total</p>
+                        <p className="mt-1 text-xl font-bold">9.1 km</p>
+                      </div>
+                      <div className="rounded-2xl bg-black p-4">
+                        <p className="text-sm text-zinc-400">CLP por km</p>
+                        <p className="mt-1 text-xl font-bold">857</p>
+                      </div>
+                    </div>
+
+                    <div className="rounded-2xl bg-cyan-400 p-4 text-black">
+                      <p className="text-sm font-medium">Recomendación</p>
+                      <p className="mt-1 text-2xl font-extrabold">ACEPTAR</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="funciones" className="mx-auto max-w-6xl px-6 py-16 md:py-20">
+        <div className="mb-10 text-center">
+          <p className="text-sm uppercase tracking-[0.25em] text-cyan-300/80">Funciones</p>
+          <h2 className="mt-3 text-3xl font-bold md:text-4xl">Todo lo que necesitas para tomar mejores decisiones</h2>
+          <p className="mx-auto mt-4 max-w-2xl leading-7 text-zinc-400">
+            Una experiencia clara, rápida y pensada para ayudarte a evaluar viajes con más criterio.
+          </p>
+        </div>
+
+        <div className="grid gap-6 md:grid-cols-4">
+          {[
+            ["1", "Análisis en tiempo real", "Evalúa cada oferta al instante para ayudarte a decidir antes de aceptar un viaje."],
+            ["2", "Recomendación clara", "Muestra una acción sugerida como Aceptar o Rechazar según tus parámetros configurados."],
+            ["3", "Configuración personalizada", "Ajusta valores mínimos por kilómetro, precio mínimo y otros criterios según tu forma de trabajar."],
+            ["4", "Diseño liviano", "Pensado para funcionar de forma simple, rápida y cómoda durante la jornada."],
+          ].map(([n, title, text]) => (
+            <div key={n} className="rounded-3xl border border-white/10 bg-white/5 p-6">
+              <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-2xl bg-cyan-400 text-lg font-bold text-black">
+                {n}
+              </div>
+              <h3 className="text-xl font-semibold">{title}</h3>
+              <p className="mt-3 text-sm leading-6 text-zinc-400">{text}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section id="beneficios" className="border-y border-white/10 bg-zinc-950">
+        <div className="mx-auto max-w-6xl px-6 py-16 md:py-20">
+          <div className="grid gap-6 md:grid-cols-3">
+            {[
+              ["Más control", "Evita viajes poco convenientes y mejora tu criterio de aceptación."],
+              ["Más claridad", "Visualiza mejor la rentabilidad estimada de cada oferta y decide más rápido."],
+              ["Más confianza", "Usa una interfaz clara, rápida y orientada a conductores con prueba gratis incluida."],
+            ].map(([title, text]) => (
+              <div key={title} className="rounded-3xl border border-white/10 bg-black p-6">
+                <h3 className="text-2xl font-bold">{title}</h3>
+                <p className="mt-3 leading-7 text-zinc-400">{text}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-6 py-16 md:py-20">
+        <div className="grid gap-8 md:grid-cols-2">
+          <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
+            <p className="text-sm uppercase tracking-[0.25em] text-cyan-300/80">Opiniones</p>
+            <h2 className="mt-3 text-3xl font-bold">Deja tu opinión</h2>
+            <p className="mt-4 leading-7 text-zinc-400">
+              Comparte tu experiencia usando la app. Esto ayudará a otros usuarios a confiar y entender mejor el valor del sistema.
+            </p>
+          </div>
+
+          <div className="rounded-3xl border border-white/10 bg-zinc-950 p-8">
+            <form className="space-y-4">
+              <input
+                type="text"
+                placeholder="Tu nombre"
+                className="w-full rounded-xl border border-white/10 bg-black px-4 py-3 text-white placeholder-zinc-500"
+              />
+              <textarea
+                placeholder="Escribe tu opinión..."
+                rows={4}
+                className="w-full rounded-xl border border-white/10 bg-black px-4 py-3 text-white placeholder-zinc-500"
+              />
+              <button
+                type="submit"
+                className="w-full rounded-xl bg-cyan-400 px-4 py-3 font-semibold text-black transition hover:scale-[1.02]"
+              >
+                Enviar opinión
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" className="border-t border-white/10 bg-gradient-to-b from-zinc-950 to-black">
+        <div className="mx-auto max-w-4xl px-6 py-16 md:py-20">
+          <p className="text-center text-sm uppercase tracking-[0.25em] text-cyan-300/80">FAQ</p>
+          <h2 className="mt-3 text-center text-3xl font-bold md:text-4xl">Preguntas frecuentes</h2>
+
+          <div className="mt-10 space-y-4">
+            {[
+              ["¿Es compatible con mi celular?", "Está pensada para dispositivos Android."],
+              ["¿Cómo funciona la prueba gratis?", "La app ofrece 5 días de prueba gratuita antes del plan premium."],
+              ["¿La app analiza viajes en tiempo real?", "Sí. El objetivo es mostrar la rentabilidad estimada y una recomendación visual rápida."],
+              ["¿Cómo contacto a soporte?", "Puedes escribir a soporte@viajerentablepro.com para ayuda, dudas o seguimiento."],
+            ].map(([q, a]) => (
+              <div key={q} className="rounded-2xl border border-white/10 bg-black/40 p-5">
+                <p className="font-semibold text-white">{q}</p>
+                <p className="mt-2 text-sm leading-6 text-zinc-400">{a}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="descarga" className="mx-auto max-w-4xl px-6 py-16 text-center md:py-20">
+        <p className="text-sm uppercase tracking-[0.25em] text-cyan-300/80">Descarga</p>
+        <h2 className="mt-3 text-3xl font-bold md:text-4xl">¿Listo para probar Viaje Rentable Pro?</h2>
+        <p className="mx-auto mt-4 max-w-2xl leading-7 text-zinc-400">
+          Página pensada para transmitir confianza, mostrar mejor el valor de la app y dejar una imagen más profesional.
         </p>
 
-        <a href="#" class="btn">Descargar en Google Play</a>
+        <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+          <a
+            href="#"
+            className="rounded-2xl bg-cyan-400 px-6 py-3 font-semibold text-black transition hover:scale-[1.02]"
+          >
+            Descargar en Google Play
+          </a>
+          <a
+            href="mailto:soporte@viajerentablepro.com"
+            className="rounded-2xl border border-white/20 px-6 py-3 font-semibold text-white transition hover:bg-white/5"
+          >
+            soporte@viajerentablepro.com
+          </a>
+        </div>
+      </section>
+
+      <footer className="border-t border-white/10 px-6 py-8 text-center text-sm text-zinc-500">
+        © 2026 VTG Systems · Viaje Rentable Pro. Todos los derechos reservados.
+      </footer>
     </div>
+  );
+}
 
-    <div class="app-card">
-        <h3>Viaje detectado</h3>
-        <p>La Florida → Providencia</p>
-
-        <p><strong>$7.800</strong></p>
-
-        <p>Distancia: 9.1 km</p>
-        <p>CLP/km: 857</p>
-
-        <div class="highlight">ACEPTAR</div>
-    </div>
-
-</section>
-
-<!-- FUNCIONES -->
-<section class="section" id="funciones">
-    <h2>Funciones principales</h2>
-
-    <div class="grid">
-        <div class="card">Análisis en tiempo real</div>
-        <div class="card">Recomendación automática</div>
-        <div class="card">Configuración personalizada</div>
-        <div class="card">Interfaz simple</div>
-    </div>
-</section>
-
-<!-- BENEFICIOS -->
-<section class="section" id="beneficios">
-    <h2>¿Por qué usarla?</h2>
-
-    <div class="grid">
-        <div class="card">Evita viajes poco rentables</div>
-        <div class="card">Mejora tus ganancias</div>
-        <div class="card">Decisiones más rápidas</div>
-        <div class="card">Mayor control</div>
-    </div>
-</section>
-
-<!-- FAQ -->
-<section class="section" id="faq">
-    <h2>Preguntas frecuentes</h2>
-
-    <div class="grid">
-        <div class="card">¿Funciona en Android? ✔</div>
-        <div class="card">¿Tiene prueba gratis? ✔</div>
-        <div class="card">¿Analiza en tiempo real? ✔</div>
-        <div class="card">¿Tiene soporte? ✔</div>
-    </div>
-</section>
-
-<!-- DESCARGA -->
-<section class="section">
-    <h2>Descarga Viaje Rentable Pro</h2>
-
-    <p style="color:#aaa;margin:20px;">
-        Prueba gratis por 5 días
-    </p>
-
-    <a href="#" class="btn">Descargar ahora</a>
-
-    <p style="margin-top:20px;color:#777;">
-        soporte@viajerentablepro.com
-    </p>
-</section>
-
-<!-- FOOTER -->
-<footer>
-    © 2026 VTG Systems · Viaje Rentable Pro
-</footer>
-
-</body>
-</html>
